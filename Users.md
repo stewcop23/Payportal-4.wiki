@@ -34,5 +34,16 @@ get methods exist for many of the variables stored by a User, these variables in
 * Current logged in user
 
 # CardHolder
+Cardholders are similar in a lot of ways to users, but with some key differences, these users can have cards.
+## Attributes
+(in addition to the ones from its parent class)
+* Name
+* Email
+* Phone number
 
+## createCard(Card)
+this is one of the methods that took the longest to develop. it takes the specified file, creates a copy of it, then copies that info back into the original file, bt with a new card added to the file.
 # Admin
+
+should at some point be able to change any info about any user, but that's not fully implemented at this point.
+largely the same as its parent class.

@@ -2,7 +2,7 @@
 |GUI|
 |-|
 |+~ loggedin : boolean <br/> +~ frame : Jframe |
-|+~ main(String[]) : void <br/>  +~ login() : void <br/>  +~ errorMsg(String): void <br/>  +~ mainGUI(User): void |
+|+~ main(args : String[]) : void <br/>  +~ login() : void <br/>  +~ errorMsg(msg : String): void <br/>  +~ mainGUI(user : User): void |
 
 ## main(String[])
 

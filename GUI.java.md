@@ -1,8 +1,8 @@
 `GUI.java` is where most of the UI happens, it is run automatically once `Main.java` has collected all of the users
 |GUI|
 |-|
-|+~ boolean loggedin <br/> +~ Jframe frame|
-|+~ main(String[]) <br/>  +~ login()<br/>  +~ errorMsg(String)<br/>  +~ mainGUI(User)|
+|+~ loggedin : boolean <br/> +~ frame : Jframe |
+|+~ main(String[]) : void <br/>  +~ login() : void <br/>  +~ errorMsg(String): void <br/>  +~ mainGUI(User): void |
 
 ## main(String[])
 

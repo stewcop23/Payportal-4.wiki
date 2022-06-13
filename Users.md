@@ -9,16 +9,16 @@ This is the parent class for the `Admin` and `CardHolder` classes, therefore it 
 
 |User|
 |----|
-|- String username <br/> - String password <br/> - boolean isLogged <br/> -~ Scanner scan <br/> -~ ArrayList<User> users|
-|+ User(String,String,Scanner,boolean) <br/> + boolean login(String,String) <br/> + String type() <br/> + setLogged(boolean) <br/> + boolean isLogged() <br/> + changePassword(String) <br/> + String getUsername() <br/> + String getPassword() <br/> +~ ArrayList<User> getUserArray() <br/> + updateFile(File,User,String) <br/> + updatefile(File,User,String,boolean) <br/> +~ addToArray(User) <br/> +~ boolean duExist(String) <br/> +~ int getUserIndex(String) <br/> +~ User findUser(String) <br/> +~ User getLoggedInUser() <br/> + String toString()|
+|- username : String <br/> - password : String <br/> - isLogged : boolean <br/> -~ scan: Scanner <br/> -~  users : ArrayList\<User\>|
+|+ User(String,String,Scanner,boolean) <br/> + login(String,String) : boolean  <br/> + type() : String  <br/> + setLogged(boolean) <br/> + isLogged() : boolean <br/> + changePassword(String) <br/> + getUsername() : String <br/> + getPassword() : String <br/> +~ getUserArray() : ArrayList\<User\> <br/> + updateFile(File,User,String) <br/> + updatefile(File,User,String,boolean) <br/> +~ addToArray(User) <br/> +~ duExist(String) : boolean <br/> +~ getUserIndex(String) : int <br/> +~ findUser(String) : User <br/> +~ getLoggedInUser(): User <br/> + toString() : String |
 
 
 # CardHolder
 Cardholders are similar in a lot of ways to users, but with some key differences, these users can have cards.
 |CardHolder|
 |-|
-|- String name <br/> - String email <br/> - String phonenumber <br/> - ArrayList<Cards> cards|
-|+ CardHolder(String,String,String,String,String,Scanner,boolean) <br/> + String type() <br/> + String getName() <br/> + setName(String) <br/> + String getEmail <br/> + setEmail(String) <br/> + String getPhoneNumber() <br/> + setPhoneNumber(String) <br/> + createCard(Card) <br/> + addCard(Card) <br/> + ArrayList<Card> getCards()|
+|- name : String  <br/> - email : String <br/> - phonenumber : String <br/> -  cards : ArrayList\<Cards\> |
+|+ CardHolder(String,String,String,String,String,Scanner,boolean) <br/> + type() : String <br/> + getName() : String  <br/> + setName(String) <br/> + getEmail : String <br/> + setEmail(String) <br/> + getPhoneNumber() :String <br/> + setPhoneNumber(String) <br/> + createCard(Card) <br/> + addCard(Card) <br/> + getCards() : ArrayList\<Card\> |
 
 
 # Admin
@@ -26,7 +26,7 @@ Cardholders are similar in a lot of ways to users, but with some key differences
 |Admin|
 |-|
 | (has no new attributes)|
-|+ Admin(String,String,Scanner,boolean) <br/> + String type()|
+|+ Admin(String,String,Scanner,boolean) <br/> + type() : String |
 
 should at some point be able to change any info about any user, but that's not fully implemented at this point.
 largely the same as its parent class.

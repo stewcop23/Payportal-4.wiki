@@ -10,7 +10,7 @@ This is the parent class for the `Admin` and `CardHolder` classes, therefore it 
 |User|
 |----|
 |- String username <br/> - String password <br/> - boolean isLogged <br/> -~ Scanner scan <br/> -~ ArrayList<User> users|
-|+ User(String,String,Scanner,boolean) <br/> + boolean login(String,String) <br/> + String type() <br/> + setLogged(boolean) <br/> + boolean isLogged() + changePassword(String) <br/> + String getUsername() <br/> + String getPassword() <br/> +~ ArrayList<User> getUserArray() <br/> + updateFile(File,User,String) <br/> + updatefile(File,User,String,boolean) <br/> +~ addToArray(User) <br/> +~ boolean duExist(String) <br/> +~ int getUserIndex(String) <br/> +~ User findUser(String) <br/> +~ User getLoggedInUser() <br/> + String toString()|
+|+ User(String,String,Scanner,boolean) <br/> + boolean login(String,String) <br/> + String type() <br/> + setLogged(boolean) <br/> + boolean isLogged() <br/> + changePassword(String) <br/> + String getUsername() <br/> + String getPassword() <br/> +~ ArrayList<User> getUserArray() <br/> + updateFile(File,User,String) <br/> + updatefile(File,User,String,boolean) <br/> +~ addToArray(User) <br/> +~ boolean duExist(String) <br/> +~ int getUserIndex(String) <br/> +~ User findUser(String) <br/> +~ User getLoggedInUser() <br/> + String toString()|
 
 
 # CardHolder

@@ -4,16 +4,16 @@ There are two main types of cards in my code: Debit cards and Visa cards. I know
 |Card|
 |-|
 |- cardNumber : String <br/> - expmonth : int <br/> - expyear : int <br/> - CVV : int |
-|+ Card() <br/> + Card(String,int,int,int) <br/> + getCardNumber() : String <br/> + getExpMonth : String  <br/> + getExpYear : String  <br/> + getCVV() : String <br/> + toString() : String |
+|+ Card() <br/> + Card(cardNumber : String, expmonth : int, expyear : int, cvv : int) <br/> + getCardNumber() : String <br/> + getExpMonth() : String  <br/> + getExpYear() : String  <br/> + getCVV() : String <br/> + toString() : String |
 
 # Debit
 |Debit|
 |-|
 |- ballance : int |
-|+ Debit() <br/> + Debit(String,int,int,int,int) <br/> + checkBallance(int) : boolean  <br/> + transaction(int) : void <br/> + getBallance() : int <br/> + deposit(int) : void|
+|+ Debit() <br/> + Debit(cardNumber : String, expmonth : int, expyear : int,cvv : int, ballance : int) <br/> + checkBallance(ammount : int) : boolean  <br/> + transaction(ammount : int) : void <br/> + getBallance() : int <br/> + deposit(ammount : int) : void|
 
 # Visa
 |Visa|
 |-|
 |- debt : int |
-|+ Visa() <br/> + Visa(String,int,int,int,int) <br/> + getDebt : int <br/> + charge(Double) : void <br/> + payDebt(int): void <br/> + toString() : String |
+|+ Visa() <br/> + Visa(cardNumber : String, expmonth : int, expYear : int, cvv : int, debt : int) <br/> + getDebt : int <br/> + charge(ammount : Double) : void <br/> + payDebt(ammount : int): void <br/> + toString() : String |

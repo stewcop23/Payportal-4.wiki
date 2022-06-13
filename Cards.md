@@ -3,17 +3,17 @@ There are two main types of cards in my code: Debit cards and Visa cards. I know
 
 |Card|
 |-|
-|- String cardNumber <br/> - int expmonth <br/> - int expyear <br/> - int CVV|
-|+ Card() <br/> + Card(String,int,int,int) <br/> + String getCardNumber() <br/> + String getExpMonth <br/> + String getExpYear <br/> + String getCVV() <br/> + String toString()|
+|- cardNumber : String <br/> - expmonth : int <br/> - expyear : int <br/> - CVV : int |
+|+ Card() <br/> + Card(String,int,int,int) <br/> + getCardNumber() : String <br/> + getExpMonth : String  <br/> + getExpYear : String  <br/> + getCVV() : String <br/> + toString() : String |
 
 # Debit
 |Debit|
 |-|
-|- int ballance|
-|+ Debit() <br/> + Debit(String,int,int,int,int) <br/> + boolean checkBallance(int) <br/> + transaction(int) <br/> + int getBallance() <br/> + deposit(int)|
+|- ballance : int |
+|+ Debit() <br/> + Debit(String,int,int,int,int) <br/> + checkBallance(int) : boolean  <br/> + transaction(int) : void <br/> + getBallance() : int <br/> + deposit(int) : void|
 
 # Visa
 |Visa|
 |-|
-|- int debt|
-|+ Visa() <br/> + Visa(String,int,int,int,int) <br/> + int getDebt <br/> + charge(Double) <br/> + payDebt(int) <br/> + String toString()|
+|- debt : int |
+|+ Visa() <br/> + Visa(String,int,int,int,int) <br/> + getDebt : int <br/> + charge(Double) : void <br/> + payDebt(int): void <br/> + toString() : String |

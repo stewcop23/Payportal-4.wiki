@@ -1,8 +1,12 @@
 `GUI.java` is where most of the UI happens, it is run automatically once `Main.java` has collected all of the users
+|GUI|
+|-|
+|+~ boolean loggedin <br/> +~ Jframe frame|
+|+~ main(String[]) <br/>  +~ login()<br/>  +~ errorMsg(String)<br/>  +~ mainGUI(User)|
 
 ## main(String[])
 
-Creates the first screen that a user would see, and allows the user to either create a new account or log in to an existing one. If a user logs into an account this window is closed and 'mainGUI()` is called.
+Creates the first screen that a user would see, and allows the user to either create a new account or log in to an existing one. If a user logs into an account or creates a new one, this window is closed and 'mainGUI()` is called with either the logged-in user or the freshly created one.
 
 ## errorMsg(String)
 

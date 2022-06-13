@@ -10,7 +10,7 @@ There are two main types of cards in my code: Debit cards and Visa cards. I know
 |Debit|
 |-|
 |- int ballance|
-|+ Debit() <br/> + Debit(String,int,int,int,int) <br/> + boolean ccheckBallance(int) <br/> + transaction(int) <br/> + int getBallance() <br/> + deposit(int)|
+|+ Debit() <br/> + Debit(String,int,int,int,int) <br/> + boolean checkBallance(int) <br/> + transaction(int) <br/> + int getBallance() <br/> + deposit(int)|
 
 # Visa
 |Visa|

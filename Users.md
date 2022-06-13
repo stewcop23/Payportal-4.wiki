@@ -10,7 +10,7 @@ This is the parent class for the `Admin` and `CardHolder` classes, therefore it 
 |User|
 |----|
 |- username : String <br/> - password : String <br/> - isLogged : boolean <br/> -~ scan: Scanner <br/> -~  users : ArrayList\<User\>|
-|+ User(String,String,Scanner,boolean) <br/> + login(String,String) : boolean  <br/> + type() : String  <br/> + setLogged(boolean) : void <br/> + isLogged() : boolean <br/> + changePassword(String) : void <br/> + getUsername() : String <br/> + getPassword() : String <br/> +~ getUserArray() : ArrayList\<User\> <br/> + updateFile(File,User,String) : void <br/> + updatefile(File,User,String,boolean) : void <br/> +~ addToArray(User) : void <br/> +~ duExist(String) : boolean <br/> +~ getUserIndex(String) : int <br/> +~ findUser(String) : User <br/> +~ getLoggedInUser(): User <br/> + toString() : String |
+|+ User(username : String, password : String, a : Scanner, cfile : boolean) <br/> + login(uname : String, password : String) : boolean  <br/> + type() : String  <br/> + setLogged(log : boolean) : void <br/> + isLogged() : boolean <br/> + changePassword(newPassword : String) : void <br/> + getUsername() : String <br/> + getPassword() : String <br/> +~ getUserArray() : ArrayList\<User\> <br/> + updateFile(file : File,user : User, info : String) : void <br/> + updatefile(file : File, user : User, info : String, newline : boolean) : void <br/> +~ addToArray(user : User) : void <br/> +~ duExist(uname : String) : boolean <br/> +~ getUserIndex(uname : String) : int <br/> +~ findUser(uname : String) : User <br/> +~ getLoggedInUser(): User <br/> + toString() : String |
 
 
 # CardHolder
@@ -18,7 +18,7 @@ Cardholders are similar in a lot of ways to users, but with some key differences
 |CardHolder|
 |-|
 |- name : String  <br/> - email : String <br/> - phonenumber : String <br/> -  cards : ArrayList\<Cards\> |
-|+ CardHolder(String,String,String,String,String,Scanner,boolean) <br/> + type() : String <br/> + getName() : String  <br/> + setName(String) : void <br/> + getEmail : String <br/> + setEmail(String) : void <br/> + getPhoneNumber() :String <br/> + setPhoneNumber(String) : void <br/> + createCard(Card) : void <br/> + addCard(Card) : void <br/> + getCards() : ArrayList\<Card\> |
+|+ CardHolder(username : String, password : String, name : String, email: String, phoneNumber : String, a : Scanner, cfile : boolean) <br/> + type() : String <br/> + getName() : String  <br/> + setName(name : String) : void <br/> + getEmail : String <br/> + setEmail(email : String) : void <br/> + getPhoneNumber() :String <br/> + setPhoneNumber(phoneNumber : String) : void <br/> + createCard(card : Card) : void <br/> + addCard(card : Card) : void <br/> + getCards() : ArrayList\<Card\> |
 
 
 # Admin
@@ -26,7 +26,7 @@ Cardholders are similar in a lot of ways to users, but with some key differences
 |Admin|
 |-|
 | (has no new attributes)|
-|+ Admin(String,String,Scanner,boolean) <br/> + type() : String |
+|+ Admin(username : String, password : String, a : Scanner, cfile : boolean) <br/> + type() : String |
 
 should at some point be able to change any info about any user, but that's not fully implemented at this point.
 largely the same as its parent class.

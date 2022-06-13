@@ -1,4 +1,7 @@
 `GUI.java` is where most of the UI happens, it is run automatically once `Main.java` has collected all of the users
+
+All of the `GUI$1.class` files are all of the `actionListeners` needed.
+
 |GUI|
 |-|
 |+~ loggedin : boolean <br/> +~ frame : Jframe |
